@@ -26,7 +26,7 @@ Configuration development and full-stack engineering across **JavaScript, Python
 
 ## Education
 
-- **In progress:** Developing AI Agent Applications — UCSC Extension
+- **In progress:** AI Engineering — UCSC Extension
 - B.A. Economics — UC Berkeley
 - B.S. Computer Science — Oregon State University
 
