@@ -1,35 +1,40 @@
-# Hi, I'm Jason Lim (@jhhlim)
+# Jason Lim
 
-**AI Development engineer** and full-stack developer with 10+ years building enterprise configuration systems, CPQ platforms, and automation that has driven **$1B+ in annual revenue** with **20% year-over-year growth**. I bridge business logic, system architecture, and intelligent automation — from data center hardware quoting to multi-agent AI applications.
+Applied AI engineer. I build agent and retrieval systems for the configuration, pricing, and quoting workflows I spent 11+ years engineering at Hitachi Vantara.
 
-🎓 **In progress:** AI Engineering specialization — UCSC Extension  
-🎬 **Talk:** [AI for Enterprise Systems](https://www.youtube.com/watch?v=IIW3jB_Q73U)  
-🌐 **Portfolio:** [jason-lim.lovable.app](https://jason-lim.lovable.app/)
+[LinkedIn](https://www.linkedin.com/in/jasonnlim) · San Francisco Bay Area · [Talk: AI for Enterprise Systems](https://www.youtube.com/watch?v=IIW3jB_Q73U)
 
-## What I'm building now
+## What I work on
 
-- **Agent development:** Multi-agent systems, worker–critic patterns, supervisor orchestration
-- **Frameworks & tools:** Google ADK, ADK Web, Cursor AI, AI coding agents, agent frameworks (LangChain ecosystem)
-- **APIs & models:** Gemini API, Doubleword API (open-weight models), OpenAI, Claude
-- **Stack:** Python, JavaScript/Node.js, React/Next.js, FastAPI, PostgreSQL, pgvector
-- **Focus:** Practical agent applications — tool use, MCP integration, enterprise workflow automation
+Enterprise quoting is a constraints problem: compatibility, licensing, approvals, and a bill of materials that has to be right. I use that domain to build applied AI that cites its sources, checks its work, and says when the evidence is not there.
 
-## Enterprise & full-stack background
+- **Multi-agent systems** — a supervisor, parallel specialists, and a critic that can reject an answer
+- **Retrieval for configuration** — policy and compatibility documents in, cited risks and missing parts out
+- **Evaluation** — traces and deterministic checks before a model response is treated as done
+- **Services** — Python, FastAPI, PostgreSQL/pgvector, Docker, and TypeScript when the product needs a UI
 
-Configuration development and full-stack engineering across **JavaScript, Python, Java**, and enterprise platforms:
+## Selected work
 
-- **CPQ & quoting:** Conga CPQ, ServiceNow Logik.Ai, FPX CPQ, appliance/subscription/SaaS configuration and quoting
-- **CRM & ERP:** Salesforce (Admin + Apex), Oracle business databases, OCDB
-- **Databases:** PostgreSQL, Oracle, Microsoft SQL Server — schema design, reporting, and maintenance
-- **Domain:** Data center infrastructure — hardware, software, subscriptions, appliances; BOM generation, proposal docs, product visualization, cabling logic, warehouse instruction systems
-- **Impact:** Built tools and automation used by sales, pricing, finance, supply chain, and engineering from GA through EOL
+| Project | What it shows |
+| --- | --- |
+| [mortgage-multi-agent-analyzer](https://github.com/jhhlim/mortgage-multi-agent-analyzer) | Google ADK supervisor with parallel rate, payment, and affordability agents, a compliance critic, FRED data, and a LangSmith eval suite |
+| [CPQ-BOM-ANALYZER](https://github.com/jhhlim/CPQ-BOM-ANALYZER) | RAG review of a BOM: compatibility risk, missing parts, upsells, and approvals, each tied to a source chunk |
+| [ai-cpq-assistant](https://github.com/jhhlim/ai-cpq-assistant) | FastAPI configuration assistant with pgvector retrieval over product and policy text |
+| [ai-catalog-platform](https://github.com/jhhlim/ai-catalog-platform) | Catalog product split across a web UI, a Node enrichment API, and a Java validation service |
+| [power-automate-excel-history](https://github.com/jhhlim/power-automate-excel-history) | Python change detection for SharePoint Excel workbooks, built to run from Power Automate |
+
+## Background
+
+Configuration, pricing, and quoting for data-center infrastructure: hardware, software, subscriptions, and appliances. That work covered BOM generation, proposal documents, product visualization, cabling logic, and warehouse instructions, and it was used by sales, pricing, finance, supply chain, and engineering from release through end of life.
+
+Platforms included Conga CPQ, ServiceNow Logik.ai, FPX, Salesforce (administration and Apex), and Oracle and SQL Server.
 
 ## Education
 
-- **In progress:** AI Engineering — UCSC Extension
-- B.A. Economics — UC Berkeley
 - B.S. Computer Science — Oregon State University
+- B.A. Economics — University of California, Berkeley
+- Developing AI Agent Applications — UCSC Extension
 
-## Open to collaborate on
+## Looking for
 
-Multi-agent AI systems · Google ADK · enterprise agent automation · CPQ modernization · AI-assisted configuration & quoting · data infrastructure
+AI Engineer, LLM Engineer, and Applied AI roles that put tool use, retrieval, and evaluation onto business-critical workflows. The interesting problems are the ones where a wrong configuration, a missing license, or an unsupported claim has an operational cost.
